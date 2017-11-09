@@ -1,0 +1,4 @@
+1 并发容器关注一下
+  ConcurrentHashMap用来替代同步且基于散列的Map；
+  CopyOnWriteArrayList用于在遍历操作为主要支持的情况下代替同步的List。
+  在ConcurrentMap接口中包含了对一些常见复合操作的支持，例如“若没有则添加”、替换以及有条件删除等。
